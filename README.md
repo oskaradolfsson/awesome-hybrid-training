@@ -43,6 +43,7 @@ Papers that most hybrid nutrition and programming advice traces back to.
 - [Compendium of Physical Activities](https://pacompendium.com) - MET values for hundreds of activities. The usual source for "how many calories does this burn?".
 - [Stronger By Science](https://www.strongerbyscience.com) - Long-form, research-based articles on strength training and nutrition.
 - *The Hybrid Athlete* by Alex Viada - A book on combining strength and endurance training. Paid, and widely recommended on the topic.
+- [HYROX Training Plan Generator](https://github.com/dicktracey909/awesome-off-grid-power/pull/2) - Free 4, 8 or 12 week HYROX plan by level and training days, built around the 8 km run and 8 stations, with a finish-time estimator.
 
 ## Formulas
 
