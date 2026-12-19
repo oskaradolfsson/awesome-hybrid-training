@@ -73,6 +73,7 @@ Fat                             the rest of the calories, at least 0.6 g/kg
   - [API documentation](https://openfoodfacts.github.io/openfoodfacts-server/api/) - Barcode lookup, search and full data exports. Needs only a custom User-Agent for reads.
 - [USDA FoodData Central](https://fdc.nal.usda.gov/) - The US Department of Agriculture's food composition data: lab-analysed foods, branded foods and survey data.
   - [API guide](https://fdc.nal.usda.gov/api-guide/) - REST API with a free key.
+- [Japanese Tea Brewing & Caffeine Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - CC-BY-4.0 CSV/JSON datasets of 17 verified MAFF/MEXT/USDA/CSPI tea and coffee caffeine & L-theanine benchmarks alongside 21 brewing profiles and 36 matcha latte scaling ratios.
 
 ## Open-source tools
 
